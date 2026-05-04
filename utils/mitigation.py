@@ -11,7 +11,7 @@ from aif360.algorithms.inprocessing.prejudice_remover import PrejudiceRemover
 from aif360.algorithms.postprocessing import CalibratedEqOddsPostprocessing
 from aif360.metrics import ClassificationMetric
 
-# Ignore the harmless scikit-learn FutureWarnings to keep your terminal clean!
+
 warnings.filterwarnings("ignore", category=FutureWarning)
 
 # --- AIF360 WINDOWS VIRTUAL ENVIRONMENT PATCH ---

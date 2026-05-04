@@ -1,13 +1,10 @@
 import streamlit as st
 import pandas as pd
-
-# --- IMPORT OUR BACKEND MODULES ---
 from utils.data_loader import load_and_prep_data
 from utils.models import train_baseline
 from utils.mitigation import apply_mitigation
 from utils.visualizer import create_fairness_graphs
 
-# --- PAGE CONFIGURATION ---
 st.set_page_config(
     page_title="Fairness Pipeline | Master's Thesis",
     page_icon="⚖️",
